@@ -5,4 +5,4 @@
 * [Documentation](https://github.com/MohamedEihab/icsharp/tree/Roslyn_2/Documentation)
 
 
-#### [Reach out](https://github.com/MohamedEihab/icsharp/blob/Roslyn_2/Documentation/Team_Members.md) to the developers of this open source project for any questions or feedback!
+#### Reach out to the [developers](https://github.com/MohamedEihab/icsharp/blob/Roslyn_2/Documentation/Team_Members.md) of this open source project for any questions or feedback!
